@@ -1,0 +1,6 @@
+@Mission10Bowling_HostAddress = http://localhost:5150
+
+GET {{Mission10Bowling_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
